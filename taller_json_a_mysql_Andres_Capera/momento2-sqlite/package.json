@@ -1,0 +1,19 @@
+{
+  "name": "momento2-sqlite-api-productos",
+  "version": "1.0.0",
+  "description": "Taller Backend Momento 2 - Persistencia con SQLite",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "author": "Andres Capera",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}

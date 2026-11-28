@@ -1,0 +1,20 @@
+{
+  "name": "momento3-mysql-api-productos",
+  "version": "1.0.0",
+  "description": "Taller Backend Momento 3 - Persistencia con MySQL",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "author": "Andres Capera",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "mysql2": "^3.11.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
